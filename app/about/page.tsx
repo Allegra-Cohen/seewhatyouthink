@@ -31,14 +31,14 @@ export default function AboutPage() {
           </h1>
           <div className="mb-12">
             <p>Hi! You're on my page. I vaguely remember html pages from the days of the good Internet. Claude makes it a lot easier now.</p>
-            <p>I'm interested in knowledge curation, new interfaces and large-scale qualitative data. I'm currently Program Director of Talk to the City at the AI Objectives Institute.
-            Before that, I was an ARC Fellow at Renaissance Philanthropy, and before <em>that</em>, I was at DARPA where I ran the Collaborative Knowledge Curation
-            effort.</p>
+            <p>I'm interested in knowledge curation, new interfaces and large-scale qualitative data. I currently run the Field Guide to Thinking for Ourselves in the Age of AI.
+            Before that I was Program Director of Talk to the City at the AI Objectives Institute and spent some time as an ARC Fellow at Renaissance Philanthropy.
+            Before <em>that</em>, I was at DARPA where I ran the Collaborative Knowledge Curation effort.</p>
             <p>
             My background is in computational modeling. I earned a Ph.D. from the Agricultural and Biological Engineering department at University of Florida,
             building an agent-based model of gender norms in agricultural systems. I did my postdoc on the DARPA Habitus program, where I built a little tool
             for processing the qualitative data I was eliciting from local experts in the Senegal River Valley.</p>
-            <p>I'm currently reading <s>Vernor Vinge, George Saunders and Darwin's book on worms (strangely relaxing.)</s> <em>Anathem</em> again. I'm always reading William Gibson.</p>
+            <p>I'm currently reading <s>Vernor Vinge, George Saunders and Darwin's book on worms (strangely relaxing.)</s> <s><em>Anathem</em> again.</s> <em>Up in the Old Hotel</em>. I'm always reading William Gibson.</p>
           </div>
           <div style={{ height: "10vw" }} />
         </main>
