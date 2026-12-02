@@ -9,9 +9,8 @@ const SITE_CODE = "seewhatuthink";
  * Counts one visit, per post, at GoatCounter. Renders nothing.
  *
  * Mounted from app/posts/layout.tsx, so it runs on posts and NOWHERE else: not on `/`,
- * `/writing`, `/about` or `/field-guide`. The remark reader under /field-guide/read/ is
- * a separate build and is counted (or not) by its own shell, ui/viewer/index.html in the
- * field guide repo.
+ * `/writing` or `/about`. The field guide and its reader moved to their own site,
+ * fieldguidetothinking.com (2026-12-01), which does its own counting.
  *
  * WHY A SCRIPT WE APPEND OURSELVES, rather than the <script> tag GoatCounter's docs give
  * you: the tag would load on every visit, and the two checks below have to happen first.
