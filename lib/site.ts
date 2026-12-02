@@ -11,3 +11,7 @@ export const SITE_OG_IMAGE = {
   width: 1200,
   height: 630,
 };
+
+/** The field guide's own site (moved off this blog in the site split, 2026-12-01). Every
+ *  "field guide" link on the blog points here. */
+export const FIELD_GUIDE_URL = "https://fieldguidetothinking.com/";

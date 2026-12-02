@@ -1,5 +1,6 @@
 import Link from "next/link";
 import { img } from "@/lib/imageLoader";
+import { FIELD_GUIDE_URL } from "@/lib/site";
 
 /**
  * The mobile masthead, and on desktop nothing at all.
@@ -43,7 +44,7 @@ export function LeftMargin() {
           <Link href="/" className="hover:text-accent transition-colors">home</Link>
           <Link href="/writing" className="hover:text-accent transition-colors">writing</Link>
           <Link href="/about" className="hover:text-accent transition-colors">about me</Link>
-          <Link href="/field-guide" className="hover:text-accent transition-colors">field guide</Link>
+          <Link href={FIELD_GUIDE_URL} className="hover:text-accent transition-colors">field guide</Link>
         </div>
       </div>
     </div>

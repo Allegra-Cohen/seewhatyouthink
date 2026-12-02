@@ -1,6 +1,7 @@
 import Link from "next/link";
 import { HoverBlob } from "@/app/components/HoverBlob";
 import { img } from "@/lib/imageLoader";
+import { FIELD_GUIDE_URL } from "@/lib/site";
 
 /* ── The landing page ──────────────────────────────────────────────────────────
  * The masthead, and the three ways into the site. Nothing else — no post list, no
@@ -89,7 +90,7 @@ export default function Home() {
             artClass="landing-foot"
           />
           <Destination
-            href="/field-guide"
+            href={FIELD_GUIDE_URL}
             src="/drawings/string.png"
             label="field guide"
             color="#a53f2a"
